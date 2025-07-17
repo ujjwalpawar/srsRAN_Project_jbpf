@@ -25,6 +25,10 @@
 #include "srsran/e2/e2ap_configuration.h"
 #include "srsran/gateways/sctp_network_gateway.h"
 
+#ifdef JBPF_ENABLED
+#include "jbpf.h"
+#endif
+
 namespace srsran {
 
 struct du_appconfig;
@@ -36,5 +40,7 @@ sctp_network_connector_config generate_e2ap_nw_config(const e2_appconfig& config
 
 /// Fills the DU worker manager parameters of the given worker manager configuration.
 void fill_du_worker_manager_config(worker_manager_config& config, const du_appconfig& unit_cfg);
+
+void du_generate_jbpf_config(const du_appconfig& config, struct jbpf_config *jbpf_cfg);
 
 } // namespace srsran

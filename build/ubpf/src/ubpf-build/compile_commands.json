@@ -1,0 +1,32 @@
+[
+{
+  "directory": "/users/FrossRun/srsRAN_Project_jbpf/build/ubpf/src/ubpf-build/vm",
+  "command": "/usr/bin/cc  -I/users/FrossRun/srsRAN_Project_jbpf/external/jbpf/3p/ubpf/vm/inc -I/users/FrossRun/srsRAN_Project_jbpf/build/ubpf/src/ubpf-build/vm -Wall -Werror -Iinc -O2 -Wunused-parameter -fPIC -o CMakeFiles/ubpf.dir/ubpf_jit_arm64.c.o -c /users/FrossRun/srsRAN_Project_jbpf/external/jbpf/3p/ubpf/vm/ubpf_jit_arm64.c",
+  "file": "/users/FrossRun/srsRAN_Project_jbpf/external/jbpf/3p/ubpf/vm/ubpf_jit_arm64.c"
+},
+{
+  "directory": "/users/FrossRun/srsRAN_Project_jbpf/build/ubpf/src/ubpf-build/vm",
+  "command": "/usr/bin/cc  -I/users/FrossRun/srsRAN_Project_jbpf/external/jbpf/3p/ubpf/vm/inc -I/users/FrossRun/srsRAN_Project_jbpf/build/ubpf/src/ubpf-build/vm -Wall -Werror -Iinc -O2 -Wunused-parameter -fPIC -o CMakeFiles/ubpf.dir/ubpf_jit.c.o -c /users/FrossRun/srsRAN_Project_jbpf/external/jbpf/3p/ubpf/vm/ubpf_jit.c",
+  "file": "/users/FrossRun/srsRAN_Project_jbpf/external/jbpf/3p/ubpf/vm/ubpf_jit.c"
+},
+{
+  "directory": "/users/FrossRun/srsRAN_Project_jbpf/build/ubpf/src/ubpf-build/vm",
+  "command": "/usr/bin/cc  -I/users/FrossRun/srsRAN_Project_jbpf/external/jbpf/3p/ubpf/vm/inc -I/users/FrossRun/srsRAN_Project_jbpf/build/ubpf/src/ubpf-build/vm -Wall -Werror -Iinc -O2 -Wunused-parameter -fPIC -o CMakeFiles/ubpf.dir/ubpf_jit_support.c.o -c /users/FrossRun/srsRAN_Project_jbpf/external/jbpf/3p/ubpf/vm/ubpf_jit_support.c",
+  "file": "/users/FrossRun/srsRAN_Project_jbpf/external/jbpf/3p/ubpf/vm/ubpf_jit_support.c"
+},
+{
+  "directory": "/users/FrossRun/srsRAN_Project_jbpf/build/ubpf/src/ubpf-build/vm",
+  "command": "/usr/bin/cc  -I/users/FrossRun/srsRAN_Project_jbpf/external/jbpf/3p/ubpf/vm/inc -I/users/FrossRun/srsRAN_Project_jbpf/build/ubpf/src/ubpf-build/vm -Wall -Werror -Iinc -O2 -Wunused-parameter -fPIC -o CMakeFiles/ubpf.dir/ubpf_jit_x86_64.c.o -c /users/FrossRun/srsRAN_Project_jbpf/external/jbpf/3p/ubpf/vm/ubpf_jit_x86_64.c",
+  "file": "/users/FrossRun/srsRAN_Project_jbpf/external/jbpf/3p/ubpf/vm/ubpf_jit_x86_64.c"
+},
+{
+  "directory": "/users/FrossRun/srsRAN_Project_jbpf/build/ubpf/src/ubpf-build/vm",
+  "command": "/usr/bin/cc  -I/users/FrossRun/srsRAN_Project_jbpf/external/jbpf/3p/ubpf/vm/inc -I/users/FrossRun/srsRAN_Project_jbpf/build/ubpf/src/ubpf-build/vm -Wall -Werror -Iinc -O2 -Wunused-parameter -fPIC -o CMakeFiles/ubpf.dir/ubpf_loader.c.o -c /users/FrossRun/srsRAN_Project_jbpf/external/jbpf/3p/ubpf/vm/ubpf_loader.c",
+  "file": "/users/FrossRun/srsRAN_Project_jbpf/external/jbpf/3p/ubpf/vm/ubpf_loader.c"
+},
+{
+  "directory": "/users/FrossRun/srsRAN_Project_jbpf/build/ubpf/src/ubpf-build/vm",
+  "command": "/usr/bin/cc  -I/users/FrossRun/srsRAN_Project_jbpf/external/jbpf/3p/ubpf/vm/inc -I/users/FrossRun/srsRAN_Project_jbpf/build/ubpf/src/ubpf-build/vm -Wall -Werror -Iinc -O2 -Wunused-parameter -fPIC -o CMakeFiles/ubpf.dir/ubpf_vm.c.o -c /users/FrossRun/srsRAN_Project_jbpf/external/jbpf/3p/ubpf/vm/ubpf_vm.c",
+  "file": "/users/FrossRun/srsRAN_Project_jbpf/external/jbpf/3p/ubpf/vm/ubpf_vm.c"
+}
+]

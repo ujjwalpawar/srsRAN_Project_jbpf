@@ -1,0 +1,1 @@
+/usr/bin/c++ -std=c++17 -O3 -DNDEBUG CMakeFiles/all_maps.dir/all_maps.cpp.o -o all_maps  ../../../../../../out/lib/libjbpf.a ../../../../../../out/lib/libjbpf_verifier.a ../../../../../../out/lib/libubpf.a ../../../../../libck-jbpf/lib/libck.a ../../../3p/mimalloc/libmimalloc.a /usr/lib/x86_64-linux-gnu/libpthread.a /usr/lib/x86_64-linux-gnu/librt.a -lpthread -ldl -lrt 

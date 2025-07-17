@@ -1,0 +1,5 @@
+/users/FrossRun/srsRAN_Project_jbpf/out/lib/libubpf.a
+/users/FrossRun/srsRAN_Project_jbpf/out/inc/ubpf.h
+/users/FrossRun/srsRAN_Project_jbpf/out/inc/ubpf_config.h
+/users/FrossRun/srsRAN_Project_jbpf/out/lib/cmake/ubpf/ubpfConfig.cmake
+/users/FrossRun/srsRAN_Project_jbpf/out/lib/cmake/ubpf/ubpfConfig-noconfig.cmake

@@ -49,6 +49,11 @@ if (DPDK_FOUND)
     target_link_libraries(srsdu hal_dpdk)
 endif (DPDK_FOUND)
 
+if (ENABLE_JBPF)
+        add_definitions(-DJBPF_ENABLED)
+        target_link_libraries(srsdu jbpf)
+endif (ENABLE_JBPF)
+
 add_backward(srsdu)
 
 target_include_directories(srsdu PRIVATE ${CMAKE_SOURCE_DIR} ${CMAKE_SOURCE_DIR}/external)

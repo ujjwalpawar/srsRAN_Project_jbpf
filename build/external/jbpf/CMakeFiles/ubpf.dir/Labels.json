@@ -1,0 +1,43 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "/users/FrossRun/srsRAN_Project_jbpf/build/external/jbpf/CMakeFiles/ubpf"
+		},
+		{
+			"file" : "/users/FrossRun/srsRAN_Project_jbpf/build/external/jbpf/CMakeFiles/ubpf.rule"
+		},
+		{
+			"file" : "/users/FrossRun/srsRAN_Project_jbpf/build/external/jbpf/CMakeFiles/ubpf-complete.rule"
+		},
+		{
+			"file" : "/users/FrossRun/srsRAN_Project_jbpf/build/ubpf/src/ubpf-stamp/ubpf-build.rule"
+		},
+		{
+			"file" : "/users/FrossRun/srsRAN_Project_jbpf/build/ubpf/src/ubpf-stamp/ubpf-configure.rule"
+		},
+		{
+			"file" : "/users/FrossRun/srsRAN_Project_jbpf/build/ubpf/src/ubpf-stamp/ubpf-download.rule"
+		},
+		{
+			"file" : "/users/FrossRun/srsRAN_Project_jbpf/build/ubpf/src/ubpf-stamp/ubpf-install.rule"
+		},
+		{
+			"file" : "/users/FrossRun/srsRAN_Project_jbpf/build/ubpf/src/ubpf-stamp/ubpf-mkdir.rule"
+		},
+		{
+			"file" : "/users/FrossRun/srsRAN_Project_jbpf/build/ubpf/src/ubpf-stamp/ubpf-patch.rule"
+		},
+		{
+			"file" : "/users/FrossRun/srsRAN_Project_jbpf/build/ubpf/src/ubpf-stamp/ubpf-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"ubpf"
+		],
+		"name" : "ubpf"
+	}
+}

@@ -1,0 +1,10 @@
+prefix=/users/FrossRun/srsRAN_Project_jbpf/build/libck-jbpf
+includedir=/users/FrossRun/srsRAN_Project_jbpf/build/libck-jbpf/include
+libdir=/users/FrossRun/srsRAN_Project_jbpf/build/libck-jbpf/lib
+
+Name: Concurrency Kit
+Description: Toolkit for well-specified design and implementation of concurrent systems
+URL: http://concurrencykit.org/
+Version: 0.7.1
+Libs: -L${libdir} -lck
+Cflags: -D__x86_64__ -I${includedir} 

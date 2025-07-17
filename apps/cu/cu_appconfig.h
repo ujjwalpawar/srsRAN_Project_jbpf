@@ -68,6 +68,10 @@ struct cu_appconfig {
 
   /// E2 configuration.
   e2_appconfig e2_cfg;
+#ifdef JBPF_ENABLED
+  /// jbpf configuration.
+  jbpf_appconfig jbpf_cfg;
+#endif
   /// TODO fill in the rest of the configuration
 };
 

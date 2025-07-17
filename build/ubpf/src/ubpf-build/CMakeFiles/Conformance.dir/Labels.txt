@@ -1,0 +1,13 @@
+# Target labels
+ Conformance
+# Source files and their labels
+/users/FrossRun/srsRAN_Project_jbpf/build/ubpf/src/ubpf-build/CMakeFiles/Conformance
+/users/FrossRun/srsRAN_Project_jbpf/build/ubpf/src/ubpf-build/CMakeFiles/Conformance.rule
+/users/FrossRun/srsRAN_Project_jbpf/build/ubpf/src/ubpf-build/CMakeFiles/Conformance-complete.rule
+/users/FrossRun/srsRAN_Project_jbpf/build/ubpf/src/ubpf-build/Conformance-prefix/src/Conformance-stamp/Conformance-build.rule
+/users/FrossRun/srsRAN_Project_jbpf/build/ubpf/src/ubpf-build/Conformance-prefix/src/Conformance-stamp/Conformance-configure.rule
+/users/FrossRun/srsRAN_Project_jbpf/build/ubpf/src/ubpf-build/Conformance-prefix/src/Conformance-stamp/Conformance-download.rule
+/users/FrossRun/srsRAN_Project_jbpf/build/ubpf/src/ubpf-build/Conformance-prefix/src/Conformance-stamp/Conformance-install.rule
+/users/FrossRun/srsRAN_Project_jbpf/build/ubpf/src/ubpf-build/Conformance-prefix/src/Conformance-stamp/Conformance-mkdir.rule
+/users/FrossRun/srsRAN_Project_jbpf/build/ubpf/src/ubpf-build/Conformance-prefix/src/Conformance-stamp/Conformance-patch.rule
+/users/FrossRun/srsRAN_Project_jbpf/build/ubpf/src/ubpf-build/Conformance-prefix/src/Conformance-stamp/Conformance-update.rule

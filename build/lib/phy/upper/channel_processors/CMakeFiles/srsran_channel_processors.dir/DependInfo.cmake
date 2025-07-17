@@ -1,0 +1,54 @@
+
+# Consider dependencies only in project.
+set(CMAKE_DEPENDS_IN_PROJECT_ONLY OFF)
+
+# The set of languages for which implicit dependencies are needed:
+set(CMAKE_DEPENDS_LANGUAGES
+  )
+
+# The set of dependency files which are needed:
+set(CMAKE_DEPENDS_DEPENDENCY_FILES
+  "/users/FrossRun/srsRAN_Project_jbpf/lib/phy/upper/channel_processors/channel_processor_factories.cpp" "lib/phy/upper/channel_processors/CMakeFiles/srsran_channel_processors.dir/channel_processor_factories.cpp.o" "gcc" "lib/phy/upper/channel_processors/CMakeFiles/srsran_channel_processors.dir/channel_processor_factories.cpp.o.d"
+  )
+
+# Targets to which this target links.
+set(CMAKE_TARGET_LINKED_INFO_FILES
+  "/users/FrossRun/srsRAN_Project_jbpf/build/lib/phy/upper/channel_processors/CMakeFiles/srsran_pbch_encoder.dir/DependInfo.cmake"
+  "/users/FrossRun/srsRAN_Project_jbpf/build/lib/phy/upper/channel_processors/CMakeFiles/srsran_pbch_modulator.dir/DependInfo.cmake"
+  "/users/FrossRun/srsRAN_Project_jbpf/build/lib/phy/upper/channel_processors/CMakeFiles/srsran_pdcch_encoder.dir/DependInfo.cmake"
+  "/users/FrossRun/srsRAN_Project_jbpf/build/lib/phy/upper/channel_processors/CMakeFiles/srsran_pdcch_modulator.dir/DependInfo.cmake"
+  "/users/FrossRun/srsRAN_Project_jbpf/build/lib/phy/upper/channel_processors/CMakeFiles/srsran_pdcch_processor.dir/DependInfo.cmake"
+  "/users/FrossRun/srsRAN_Project_jbpf/build/lib/phy/upper/channel_processors/pdsch/CMakeFiles/srsran_pdsch_processor.dir/DependInfo.cmake"
+  "/users/FrossRun/srsRAN_Project_jbpf/build/lib/phy/upper/channel_processors/CMakeFiles/srsran_prach_detector.dir/DependInfo.cmake"
+  "/users/FrossRun/srsRAN_Project_jbpf/build/lib/phy/upper/channel_processors/CMakeFiles/srsran_pucch_demodulator.dir/DependInfo.cmake"
+  "/users/FrossRun/srsRAN_Project_jbpf/build/lib/phy/upper/channel_processors/CMakeFiles/srsran_pucch_detector.dir/DependInfo.cmake"
+  "/users/FrossRun/srsRAN_Project_jbpf/build/lib/phy/upper/channel_processors/CMakeFiles/srsran_pucch_processor.dir/DependInfo.cmake"
+  "/users/FrossRun/srsRAN_Project_jbpf/build/lib/phy/upper/channel_processors/pusch/CMakeFiles/srsran_pusch_processor.dir/DependInfo.cmake"
+  "/users/FrossRun/srsRAN_Project_jbpf/build/lib/phy/upper/channel_processors/CMakeFiles/srsran_ssb_processor.dir/DependInfo.cmake"
+  "/users/FrossRun/srsRAN_Project_jbpf/build/lib/phy/upper/channel_processors/uci/CMakeFiles/srsran_uci_decoder.dir/DependInfo.cmake"
+  "/users/FrossRun/srsRAN_Project_jbpf/build/lib/phy/upper/channel_modulation/CMakeFiles/srsran_channel_modulation.dir/DependInfo.cmake"
+  "/users/FrossRun/srsRAN_Project_jbpf/build/lib/phy/upper/sequence_generators/CMakeFiles/srsran_sequence_generators.dir/DependInfo.cmake"
+  "/users/FrossRun/srsRAN_Project_jbpf/build/lib/phy/upper/signal_processors/CMakeFiles/srsran_signal_processors.dir/DependInfo.cmake"
+  "/users/FrossRun/srsRAN_Project_jbpf/build/lib/ran/CMakeFiles/srsran_ran.dir/DependInfo.cmake"
+  "/users/FrossRun/srsRAN_Project_jbpf/build/lib/phy/upper/CMakeFiles/srsran_upper_phy_support.dir/DependInfo.cmake"
+  "/users/FrossRun/srsRAN_Project_jbpf/build/lib/phy/support/CMakeFiles/srsran_phy_support.dir/DependInfo.cmake"
+  "/users/FrossRun/srsRAN_Project_jbpf/build/lib/instrumentation/CMakeFiles/srsran_instrumentation.dir/DependInfo.cmake"
+  "/users/FrossRun/srsRAN_Project_jbpf/build/lib/phy/generic_functions/CMakeFiles/srsran_generic_funcs.dir/DependInfo.cmake"
+  "/users/FrossRun/srsRAN_Project_jbpf/build/lib/phy/generic_functions/CMakeFiles/srsran_generic_funcs_dft.dir/DependInfo.cmake"
+  "/users/FrossRun/srsRAN_Project_jbpf/build/lib/phy/upper/channel_coding/CMakeFiles/srsran_channel_coding.dir/DependInfo.cmake"
+  "/users/FrossRun/srsRAN_Project_jbpf/build/lib/phy/upper/channel_coding/CMakeFiles/srsran_crc_calculator.dir/DependInfo.cmake"
+  "/users/FrossRun/srsRAN_Project_jbpf/build/lib/phy/upper/channel_coding/polar/CMakeFiles/srsran_polar.dir/DependInfo.cmake"
+  "/users/FrossRun/srsRAN_Project_jbpf/build/lib/phy/upper/channel_coding/ldpc/CMakeFiles/srsran_ldpc.dir/DependInfo.cmake"
+  "/users/FrossRun/srsRAN_Project_jbpf/build/lib/phy/upper/channel_coding/short/CMakeFiles/srsran_short_block.dir/DependInfo.cmake"
+  "/users/FrossRun/srsRAN_Project_jbpf/build/lib/support/CMakeFiles/srsran_support.dir/DependInfo.cmake"
+  "/users/FrossRun/srsRAN_Project_jbpf/build/lib/support/network/CMakeFiles/srsran_network.dir/DependInfo.cmake"
+  "/users/FrossRun/srsRAN_Project_jbpf/build/external/jbpf/src/core/CMakeFiles/jbpf.dir/DependInfo.cmake"
+  "/users/FrossRun/srsRAN_Project_jbpf/build/external/jbpf/3p/mimalloc/CMakeFiles/mimalloc-static.dir/DependInfo.cmake"
+  "/users/FrossRun/srsRAN_Project_jbpf/build/lib/phy/upper/CMakeFiles/log_likelihood_ratio.dir/DependInfo.cmake"
+  "/users/FrossRun/srsRAN_Project_jbpf/build/lib/srsvec/CMakeFiles/srsvec.dir/DependInfo.cmake"
+  "/users/FrossRun/srsRAN_Project_jbpf/build/lib/srslog/CMakeFiles/srslog.dir/DependInfo.cmake"
+  "/users/FrossRun/srsRAN_Project_jbpf/build/external/fmt/CMakeFiles/fmt.dir/DependInfo.cmake"
+  )
+
+# Fortran module output directory.
+set(CMAKE_Fortran_TARGET_MODULE_DIR "")

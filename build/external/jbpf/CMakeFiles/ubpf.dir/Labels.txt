@@ -1,0 +1,13 @@
+# Target labels
+ ubpf
+# Source files and their labels
+/users/FrossRun/srsRAN_Project_jbpf/build/external/jbpf/CMakeFiles/ubpf
+/users/FrossRun/srsRAN_Project_jbpf/build/external/jbpf/CMakeFiles/ubpf.rule
+/users/FrossRun/srsRAN_Project_jbpf/build/external/jbpf/CMakeFiles/ubpf-complete.rule
+/users/FrossRun/srsRAN_Project_jbpf/build/ubpf/src/ubpf-stamp/ubpf-build.rule
+/users/FrossRun/srsRAN_Project_jbpf/build/ubpf/src/ubpf-stamp/ubpf-configure.rule
+/users/FrossRun/srsRAN_Project_jbpf/build/ubpf/src/ubpf-stamp/ubpf-download.rule
+/users/FrossRun/srsRAN_Project_jbpf/build/ubpf/src/ubpf-stamp/ubpf-install.rule
+/users/FrossRun/srsRAN_Project_jbpf/build/ubpf/src/ubpf-stamp/ubpf-mkdir.rule
+/users/FrossRun/srsRAN_Project_jbpf/build/ubpf/src/ubpf-stamp/ubpf-patch.rule
+/users/FrossRun/srsRAN_Project_jbpf/build/ubpf/src/ubpf-stamp/ubpf-update.rule

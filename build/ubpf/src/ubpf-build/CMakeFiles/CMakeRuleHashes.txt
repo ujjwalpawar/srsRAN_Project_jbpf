@@ -1,0 +1,11 @@
+# Hashes of file build rules.
+f956b39292c89ee4fe926136a2f3ca9a CMakeFiles/Conformance
+f956b39292c89ee4fe926136a2f3ca9a CMakeFiles/Conformance-build
+72d891b0d5fbdf34f7286989a25913a4 CMakeFiles/Conformance-complete
+c694f729b1928451989985f6a0ecb501 Conformance-prefix/src/Conformance-stamp/Conformance-build
+72a4692d48a9db53ccec732640499e44 Conformance-prefix/src/Conformance-stamp/Conformance-configure
+75dc8506e46d634bc4fd5841525da13a Conformance-prefix/src/Conformance-stamp/Conformance-download
+c3ca3ccdbdf6ad56b07f4184967a2a60 Conformance-prefix/src/Conformance-stamp/Conformance-install
+d7265033243c7e06d35655fb8b071d06 Conformance-prefix/src/Conformance-stamp/Conformance-mkdir
+66f251a9d01faa621661041f64394e88 Conformance-prefix/src/Conformance-stamp/Conformance-patch
+7b8c2bcdfc6c8ab9a1b5ae5422dcb295 Conformance-prefix/src/Conformance-stamp/Conformance-update

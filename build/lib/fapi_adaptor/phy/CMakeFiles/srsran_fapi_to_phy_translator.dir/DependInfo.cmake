@@ -1,0 +1,33 @@
+
+# Consider dependencies only in project.
+set(CMAKE_DEPENDS_IN_PROJECT_ONLY OFF)
+
+# The set of languages for which implicit dependencies are needed:
+set(CMAKE_DEPENDS_LANGUAGES
+  )
+
+# The set of dependency files which are needed:
+set(CMAKE_DEPENDS_DEPENDENCY_FILES
+  "/users/FrossRun/srsRAN_Project_jbpf/lib/fapi_adaptor/phy/fapi_to_phy_translator.cpp" "lib/fapi_adaptor/phy/CMakeFiles/srsran_fapi_to_phy_translator.dir/fapi_to_phy_translator.cpp.o" "gcc" "lib/fapi_adaptor/phy/CMakeFiles/srsran_fapi_to_phy_translator.dir/fapi_to_phy_translator.cpp.o.d"
+  )
+
+# Targets to which this target links.
+set(CMAKE_TARGET_LINKED_INFO_FILES
+  "/users/FrossRun/srsRAN_Project_jbpf/build/lib/fapi_adaptor/phy/messages/CMakeFiles/srsran_fapi_phy_message_adaptors.dir/DependInfo.cmake"
+  "/users/FrossRun/srsRAN_Project_jbpf/build/lib/fapi_adaptor/CMakeFiles/srsran_fapi_precoding_matrix_tools.dir/DependInfo.cmake"
+  "/users/FrossRun/srsRAN_Project_jbpf/build/lib/instrumentation/CMakeFiles/srsran_instrumentation.dir/DependInfo.cmake"
+  "/users/FrossRun/srsRAN_Project_jbpf/build/lib/phy/support/CMakeFiles/srsran_phy_support.dir/DependInfo.cmake"
+  "/users/FrossRun/srsRAN_Project_jbpf/build/lib/support/CMakeFiles/srsran_support.dir/DependInfo.cmake"
+  "/users/FrossRun/srsRAN_Project_jbpf/build/lib/support/network/CMakeFiles/srsran_network.dir/DependInfo.cmake"
+  "/users/FrossRun/srsRAN_Project_jbpf/build/external/jbpf/src/core/CMakeFiles/jbpf.dir/DependInfo.cmake"
+  "/users/FrossRun/srsRAN_Project_jbpf/build/external/jbpf/3p/mimalloc/CMakeFiles/mimalloc-static.dir/DependInfo.cmake"
+  "/users/FrossRun/srsRAN_Project_jbpf/build/lib/srsvec/CMakeFiles/srsvec.dir/DependInfo.cmake"
+  "/users/FrossRun/srsRAN_Project_jbpf/build/lib/fapi_adaptor/CMakeFiles/srsran_fapi_uci_part2_tools.dir/DependInfo.cmake"
+  "/users/FrossRun/srsRAN_Project_jbpf/build/lib/phy/upper/CMakeFiles/srsran_upper_phy_support.dir/DependInfo.cmake"
+  "/users/FrossRun/srsRAN_Project_jbpf/build/lib/ran/CMakeFiles/srsran_ran.dir/DependInfo.cmake"
+  "/users/FrossRun/srsRAN_Project_jbpf/build/lib/srslog/CMakeFiles/srslog.dir/DependInfo.cmake"
+  "/users/FrossRun/srsRAN_Project_jbpf/build/external/fmt/CMakeFiles/fmt.dir/DependInfo.cmake"
+  )
+
+# Fortran module output directory.
+set(CMAKE_Fortran_TARGET_MODULE_DIR "")

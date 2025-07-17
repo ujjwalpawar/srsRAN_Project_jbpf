@@ -48,6 +48,7 @@ struct nru_appconfig {
 };
 
 /// Metrics report configuration.
+// -- commented out as it is in the gnb_appconfig
 struct metrics_appconfig {
   std::string addr = "127.0.0.1";
   uint16_t    port = 55555;
@@ -73,6 +74,10 @@ struct du_appconfig {
   buffer_pool_appconfig buffer_pool_config;
   /// Expert configuration.
   expert_execution_appconfig expert_execution_cfg;
+#ifdef JBPF_ENABLED
+  /// jbpf configuration.
+  jbpf_appconfig jbpf_cfg;
+#endif
   /// HAL configuration.
   std::optional<hal_appconfig> hal_config;
 };

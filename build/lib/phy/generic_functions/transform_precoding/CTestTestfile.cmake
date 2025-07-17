@@ -1,0 +1,6 @@
+# CMake generated Testfile for 
+# Source directory: /users/FrossRun/srsRAN_Project_jbpf/lib/phy/generic_functions/transform_precoding
+# Build directory: /users/FrossRun/srsRAN_Project_jbpf/build/lib/phy/generic_functions/transform_precoding
+# 
+# This file includes the relevant testing commands required for 
+# testing this directory and lists subdirectories to be tested as well.

@@ -1,0 +1,1 @@
+/usr/bin/c++  -Wall -O3 -DNDEBUG CMakeFiles/srsran_verifier_cli.dir/srsran_verifier_cli.cpp.o -o ../../../out/bin/srsran_verifier_cli  ../../../out/lib/libjbpf_verifier.a ../../../out/lib/libsrsran_verifier.a ../../../out/lib/libjbpf_verifier.a 

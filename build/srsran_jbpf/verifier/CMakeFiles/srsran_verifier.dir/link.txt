@@ -1,0 +1,2 @@
+/usr/bin/ar qc ../../../out/lib/libsrsran_verifier.a CMakeFiles/srsran_verifier.dir/srsran_verifier.cpp.o
+/usr/bin/ranlib ../../../out/lib/libsrsran_verifier.a

@@ -1,0 +1,1 @@
+/usr/bin/cc -fPIC  -std=gnu11 -march=native -Wall -Wno-missing-field-initializers -Wstrict-prototypes -O3 -O3 -DNDEBUG -shared -Wl,-soname,libtest_serde.so -o libtest_serde.so CMakeFiles/test_serde.dir/serde_lib_test_struct.c.o 

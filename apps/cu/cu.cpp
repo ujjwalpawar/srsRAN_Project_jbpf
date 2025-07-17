@@ -53,7 +53,6 @@
 
 // TODO remove apps/gnb/*.h
 #include "apps/cu/adapters/e2_gateways.h"
-#include "apps/gnb/gnb_appconfig_translators.h"
 
 #include "apps/services/application_message_banners.h"
 #include "apps/services/application_tracer.h"
@@ -70,6 +69,35 @@
 
 #include <atomic>
 #include <thread>
+
+#ifdef JBPF_ENABLED
+#include "jbpf.h"
+#include "jbpf_srsran_defs.h"
+// Include the translators for the CU application configuration.
+#include "cu_appconfig_translators.h"
+
+static void
+io_channel_send_output(jbpf_io_stream_id_t* stream_id, void** bufs, int num_bufs, void* ctx)
+{
+    output_socket* s = (output_socket*)ctx;
+    if (stream_id && num_bufs > 0) {
+
+      // Fetch the data and print in JSON format
+      for (auto i = 0; i < num_bufs; i++) {
+          char buffer[2048];
+          int msg_size = jbpf_io_channel_pack_msg(jbpf_get_io_ctx(), bufs[i], buffer, 2048);
+
+          if (msg_size > 0) {
+            int sent_bytes =
+              sendto(s->sockfd, buffer, msg_size, 0, (struct sockaddr*)&s->server_addr, sizeof(s->server_addr));
+            if (sent_bytes <= 0) {
+              std::cout << "Unable to send message to collector" << std::endl;
+            }
+          } 
+        }
+    }
+}
+#endif
 
 using namespace srsran;
 
@@ -244,6 +272,23 @@ int main(int argc, char** argv)
 
   // configure cgroups
   // TODO
+
+#ifdef JBPF_ENABLED  
+  struct jbpf_config *jconfig = (struct jbpf_config *) malloc(sizeof(struct jbpf_config));
+  jbpf_set_default_config_options(jconfig);
+
+  cu_generate_jbpf_config(cu_cfg, jconfig);
+
+  if (jbpf_init(jconfig) < 0) {
+    exit(-1);
+  }
+
+  // Any thread that calls a hook must be registered
+  jbpf_register_thread();
+
+  // Register the callback to handle output messages from codelets
+  jbpf_register_io_output_cb(io_channel_send_output);
+#endif
 
   // Setup size of byte buffer pool.
   app_services::buffer_pool_manager buffer_pool_service(cu_cfg.buffer_pool_config);

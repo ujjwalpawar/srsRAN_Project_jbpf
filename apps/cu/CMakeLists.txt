@@ -24,6 +24,7 @@ add_executable(srscu
 	cu_appconfig_validator.cpp
 	cu_appconfig_yaml_writer.cpp
     ../gnb/gnb_appconfig_translators.cpp
+        cu_appconfig_translators.cpp
 )
 
 install(TARGETS srscu
@@ -43,6 +44,11 @@ target_link_libraries(srscu
         srsran_pcap
         ngap_asn1
         )
+
+if (ENABLE_JBPF)
+        add_definitions(-DJBPF_ENABLED)
+        target_link_libraries(srscu jbpf)
+endif (ENABLE_JBPF)
 
 add_backward(srscu)
 
